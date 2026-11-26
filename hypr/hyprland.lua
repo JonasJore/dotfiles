@@ -9,8 +9,8 @@
 ------------------
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 hl.monitor({
-    output = "",
-    mode = "2560x1440@240",
+    output = "DP-2",
+    mode = "3440x1440@165.00",
     position = "0x0",
     scale = 1,
 })
@@ -56,6 +56,7 @@ hl.config({
         -- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
         allow_tearing = false,
         layout = "dwindle",
+
     },
 
     decoration = {
